@@ -1,6 +1,6 @@
 # driver.yearyield.dev
 
-What will my driving bring in this year? A calculator for driving, from YearYield. Coming soon: ask for it, and we'll tell you when it opens.
+This address moved to delivery.yearyield.dev.
 
 Built from one list, with every other yearyield.dev page. Don't edit it here.
 

@@ -1,7 +1,7 @@
 {
- "name": "Driving",
- "short_name": "Driving",
- "description": "What will my driving bring in this year? A calculator for driving, from YearYield. Coming soon: ask for it, and we'll tell you when it opens.",
+ "name": "Delivery",
+ "short_name": "Delivery",
+ "description": "This address moved to delivery.yearyield.dev.",
  "start_url": "/",
  "display": "browser",
  "background_color": "#f4f3ea",
