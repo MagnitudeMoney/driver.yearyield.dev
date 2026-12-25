@@ -2,7 +2,7 @@
 
 What will my driving bring in this year?
 
-For rideshare and delivery. It takes off fuel, upkeep, wear, tolls and cash-out fees, and shows what an hour and a mile really pay.
+For rideshare and delivery. It counts the time you wait as well as the time you drive, takes off fuel, upkeep, wear, tolls and cash-out fees, and shows what an hour and a mile really pay.
 
 - Not open yet. A person can ask for it at https://driver.yearyield.dev/ and get an email when it opens.
 - Every industry: https://yearyield.dev/llms.txt
