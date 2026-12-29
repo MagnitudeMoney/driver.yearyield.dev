@@ -4,4 +4,4 @@ This address moved to delivery.yearyield.dev.
 
 Built from one list, with every other yearyield.dev page. Don't edit it here.
 
-Apache 2.0. Copyright 2026 Magnitude Inc.
+Copyright 2026 Magnitude Inc. All rights reserved.
